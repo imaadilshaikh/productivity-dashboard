@@ -2,6 +2,8 @@
 
 A modern, all-in-one web-based **Productivity Dashboard** built with vanilla **HTML5, CSS3, and JavaScript**. It combines real-time weather and time-aware dynamic backgrounds with essential daily workflow tools in a clean, themeable interface.
 
+🔗 **Live Demo:** [https://productivity-dashboard-by-as.netlify.app/](https://productivity-dashboard-by-as.netlify.app/)
+
 ---
 
 ## ✨ Features
@@ -31,6 +33,7 @@ A modern, all-in-one web-based **Productivity Dashboard** built with vanilla **H
 * **Frontend:** HTML5, CSS3 (Flexbox, CSS Variables, Custom `@font-face`), Vanilla JavaScript (ES6+)
 * **API:** [WeatherAPI](https://www.weatherapi.com/)
 * **Typography:** Aeonik Font Family
+* **Deployment:** Netlify
 
 ---
 
